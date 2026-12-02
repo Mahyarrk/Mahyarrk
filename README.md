@@ -38,7 +38,7 @@ severity screening. (Python, scikit-learn, AGPL-3.0)
 
 ## Stack
 
-Python, pandas, scikit-learn, Streamlit, Rust, SQLite, uv
+Python, pandas, Streamlit, SQLite, uv
 
 ## Contact
 
