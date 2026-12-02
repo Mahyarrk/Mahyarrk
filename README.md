@@ -27,14 +27,20 @@ calculation behind every match or mismatch. Validated against my thesis, whose t
 known errors it caught. (Python, Streamlit, AGPL-3.0)
 
 ### [observer-frog](https://github.com/Mahyarrk/observer-frog)
-A status dashboard for the machines you own. One static binary with no runtime, about
-8 MB resident, that watches whatever services you list and keeps 30 days of uptime. The
-same binary is both the collector and the reporter, so the role is a setting rather than
-a separate install. It serves an installable web app, and once that is on your phone it
-sends a notification while the app is closed, which is the one thing a dashboard you have
-to open cannot do. Written in Rust rather than Python because it has to be handed to other
-people: 4 MB against 48 MB for a single-file Python executable that antivirus flags.
-(Rust, MIT)
+A status dashboard for the machines you own. One static binary with no runtime, about 8 MB
+resident, that watches whatever services you list and keeps 30 days of uptime. The same
+binary is both the collector and the reporter, so the role is a setting rather than a
+separate install. It serves an installable web app, and once that is on your phone it sends
+a notification while the app is closed, which is the one thing a dashboard you have to open
+cannot do. (Rust, MIT)
+
+Being straight about it: [Uptime Kuma](https://github.com/louislam/uptime-kuma) does more
+than this and I would point most people at it. It monitors any URL, has ninety-odd
+notification services, status pages and 2FA, and 95,000 stars say the crowd agrees. This
+exists because I wanted a single binary on machines where Docker is not an option, and
+because "is my Syncthing still Syncthing" is a narrower question than "does this URL
+answer". It knows 23 services by their signatures and not much else. If that trade sounds
+right to you, it is 8 MB and one file to install. If it does not, install Kuma.
 
 ## Stack
 Python, pandas, scikit-learn, scipy, Streamlit, Rust, SQLite, Git, uv
